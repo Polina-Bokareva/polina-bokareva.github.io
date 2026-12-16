@@ -1,5 +1,9 @@
 body { margin:0; background:#f4f1ea; color:#222; font:20px/1.6 Georgia, serif; }
-main { max-width:900px; margin:0 auto; padding:10vh 24px; display:flex; justify-content:center; gap:48px; align-items:center; flex-wrap:wrap; }
+.lang-switch { max-width:900px; margin:0 auto; padding:24px 24px 0; display:flex; justify-content:flex-end; align-items:center; gap:.4em; font-size:.9rem; color:#888; }
+.lang-switch a { color:#3d5a3a; text-decoration:none; }
+.lang-switch a:hover { text-decoration:underline; }
+.lang-switch .active { color:#222; font-weight:700; }
+main { max-width:900px; margin:0 auto; padding:6vh 24px 10vh; display:flex; justify-content:center; gap:48px; align-items:center; flex-wrap:wrap; }
 img { width:280px; aspect-ratio:4/5; object-fit:cover; }
 h1 { font-weight:400; font-size:3rem; margin:0 0 .5em; }
 .links a { display:block; color:#3d5a3a; margin:.3em 0; font-size:1.1rem; }
