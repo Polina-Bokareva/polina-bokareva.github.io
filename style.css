@@ -6,9 +6,11 @@ body { margin:0; background:#f4f1ea; color:#222; font:20px/1.6 Georgia, serif; }
 main { max-width:900px; margin:0 auto; padding:6vh 24px 10vh; display:flex; justify-content:center; gap:48px; align-items:center; flex-wrap:wrap; }
 img { width:280px; aspect-ratio:4/5; object-fit:cover; }
 h1 { font-weight:400; font-size:3rem; margin:0 0 .5em; }
-.links a { display:block; color:#3d5a3a; margin:.3em 0; font-size:1.1rem; }
+.links p { margin:.3em 0; font-size:1.1rem; display:flex; flex-wrap:wrap; align-items:center; gap:.4em; }
+.links a { color:#3d5a3a; }
+.links span { color:#888; }
 .contacts { display:flex; flex-wrap:wrap; align-items:center; gap:.4em 1.5em; margin-top:2em; font-size:1rem; }
 .contacts a { color:#222; text-decoration:none; }
 .contacts a:hover { color:#3d5a3a; }
 .contacts .tg { color:#3d5a3a; display:inline-flex; }
-@media (max-width:700px) { main { text-align:center; } .contacts { justify-content:center; } }
+@media (max-width:700px) { main { text-align:center; } .links p, .contacts { justify-content:center; } }
